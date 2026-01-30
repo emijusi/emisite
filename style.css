@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+}
+#terra {
+    width: 150px;
+    height: 150px;
+    background: brown;
+   
+    border-radius: 10px;
+
+}
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+  background: lightgreen;
+}
